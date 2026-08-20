@@ -1,0 +1,7 @@
+numpy
+scipy
+pyvinecopulib
+matplotlib
+pandas
+jupyter
+PyQt6
